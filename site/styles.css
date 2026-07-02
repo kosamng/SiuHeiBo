@@ -1,0 +1,139 @@
+:root {
+  --bg: #fff8f0;
+  --ink: #2b1810;
+  --accent: #c45c26;
+  --accent-dark: #8f3d14;
+  --muted: #6f5648;
+  --card: #ffffff;
+  --line: rgba(43, 24, 16, 0.1);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "PingFang HK", "Noto Sans TC", system-ui, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top right, rgba(196, 92, 38, 0.12), transparent 35%),
+    var(--bg);
+  line-height: 1.7;
+}
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.92rem;
+}
+
+nav a {
+  color: var(--accent-dark);
+  text-decoration: none;
+}
+
+nav a:hover { text-decoration: underline; }
+
+.hero, .legal {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 18px 50px rgba(43, 24, 16, 0.08);
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 0.75rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1.15;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 2rem 0 0.75rem;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin: 0 0 1.5rem;
+}
+
+.features {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.card {
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  background: rgba(255, 248, 240, 0.9);
+  border: 1px solid var(--line);
+}
+
+.store-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.contact {
+  margin-top: 2rem;
+}
+
+.contact ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.contact a, footer a, .legal a {
+  color: var(--accent-dark);
+}
+
+.legal p, .legal li {
+  color: var(--muted);
+}
+
+.legal strong { color: var(--ink); }
+
+footer {
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 560px) {
+  header { flex-direction: column; align-items: flex-start; }
+}
